@@ -97,10 +97,10 @@ sessions (toy sessions excluded).
 
 ## Known gaps
 - All four stages finished in-room; no unfinished stage. Final
-  isolated `--all` run was started Dec 21 evening (harness runner
-  image build); claimed stage to be recorded here verbatim when it
-  completes — until then the stage claim rests on in-room Checker
-  passes (8/8, 12/12, 6/6, 6/6) and per-stage Docker/health checks.
+  isolated `--all` completed Dec 21, 2026 19:50 IST: claimed stage 4,
+  all four folders claimed, share 1.0 each (stage-4 report stages
+  1–4 pass, highest_contiguous 4, claimed_stage "4"), agreeing with
+  in-room Checker passes (8/8, 12/12, 6/6, 6/6).
 - Held-back suites are the real grading; shipped checks are a small
   share, so spec corners beyond them are unverified by us.
 - Work distribution: Coordinator sequenced/corrected, Builder

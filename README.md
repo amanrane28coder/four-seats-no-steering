@@ -25,9 +25,9 @@ A reusable four-seat factory: sequencing, implementation, independent spec audit
   (0052b6923e5cf3f55c546a12bef42082667f6ed7). Docker build + /health
   verified in-room each stage.
 - Final check: `python -m harness run --track exposure --all --mode
-  isolated` was started Dec 21 evening; its claimed-stage line is
-  recorded in FACTORY.md Known gaps once it completes. Stage claim
-  above rests on in-room Checker passes until then.
+  isolated` completed Dec 21, 2026 19:50 IST — claimed stage 4,
+  every stage folder claimed with share 1.0 (stage-4 report:
+  stages 1–4 pass, highest_contiguous 4, claimed_stage "4").
 - Dispatch 11:30 IST Dec 21, 2026; Coordinator reported all four
   stages complete 13:19 IST (~1h49m).
 
