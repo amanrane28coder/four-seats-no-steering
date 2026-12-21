@@ -1,0 +1,15 @@
+{
+  "workspace": "/Users/amanavinashrane/dark-factory",
+  "sessions": 4,
+  "models": {
+    "gpt-6-luna": {
+      "input": 1438004,
+      "cache_write": 0,
+      "cache_read": 70064832,
+      "output": 298382,
+      "first": "2026-12-21T06:00:57.636Z",
+      "last": "2026-12-21T07:49:38.855Z",
+      "sessions": 4
+    }
+  }
+}
